@@ -5,2492 +5,3044 @@
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 12
+   "num": 12,
+   "kana": "りま"
   },
   {
    "name": "ミヤコ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 27
+   "num": 27,
+   "kana": "みやこ"
   },
   {
    "name": "クウカ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 17
+   "num": 17,
+   "kana": "くうか"
   },
   {
    "name": "水クウカ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 236
+   "num": 236,
+   "kana": "さまーくうか みずぎくうか",
+   "alias": "クウカ（サマー）"
   },
   {
    "name": "ジュン",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 42
+   "num": 42,
+   "kana": "じゅん"
   },
   {
    "name": "正月ムイミ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 136
+   "num": 136,
+   "kana": "にゅーいやーむいみ しょうがつむいみ",
+   "alias": "ムイミ（ニューイヤー）"
   },
   {
    "name": "オーエドクウカ",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 78
+   "num": 78,
+   "kana": "おーえどくうか",
+   "alias": "クウカ（オーエド）"
   },
   {
    "name": "ペコリーヌ（アストライア）",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 328
+   "num": 328,
+   "kana": "ぺこりーぬあすとらいあ"
   },
   {
    "name": "ノワールクウカ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 170
+   "num": 170,
+   "kana": "のわーるくうか",
+   "alias": "クウカ（ノワール）"
   },
   {
    "name": "シェフィ（サマー）",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 305
+   "num": 305,
+   "kana": "しぇふぃさまー みずぎしぇふぃ"
   },
   {
    "name": "クリジュン",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 211
+   "num": 211,
+   "kana": "くりすますじゅん",
+   "alias": "ジュン（クリスマス）"
   },
   {
    "name": "カオリ",
    "element": "火",
    "attack": "b",
    "getMethod": "low",
-   "num": 16
+   "num": 16,
+   "kana": "かおり"
   },
   {
    "name": "水レム",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 274
+   "num": 274,
+   "kana": "さまーれむ みずぎれむ",
+   "alias": "レム（サマー）"
   },
   {
    "name": "クリサレン",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 134
+   "num": 134,
+   "kana": "くりすますされん",
+   "alias": "サレン（クリスマス）"
   },
   {
    "name": "ヤマト",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 280
+   "num": 280,
+   "kana": "やまと"
   },
   {
    "name": "クリア（ヴァルキュリア）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 340
+   "num": 340,
+   "kana": "くりあゔぁるきゅりあ"
   },
   {
    "name": "シズル（ニューイヤー）",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 323
+   "num": 323,
+   "kana": "しずるにゅーいやー しょうがつしずる"
   },
   {
    "name": "ハロツムギ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 127
+   "num": 127,
+   "kana": "はろうぃんつむぎ",
+   "alias": "ツムギ（ハロウィン）"
   },
   {
    "name": "正月レイ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 68
+   "num": 68,
+   "kana": "にゅーいやーれい しょうがつれい",
+   "alias": "レイ（ニューイヤー）"
   },
   {
    "name": "リン2",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 108
+   "num": 108,
+   "kana": "りんでれます りん",
+   "alias": "リン（デレマス）"
   },
   {
    "name": "ヴァイオレット",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 298
+   "num": 298,
+   "kana": "うぁいおれっと"
   },
   {
    "name": "ヴァイオレット（イサナミ）",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 325
+   "num": 325,
+   "kana": "うぁいおれっといさなみ"
   },
   {
    "name": "ペコリーヌ",
    "element": "光",
    "attack": "b",
    "getMethod": "low",
-   "num": 2
+   "num": 2,
+   "kana": "ぺこりーぬ"
   },
   {
    "name": "プリペコリーヌ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 105
+   "num": 105,
+   "kana": "ぷりんせすぺこりーぬ",
+   "alias": "ペコリーヌ（プリンセス）"
   },
   {
    "name": "ハロカオリ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 164
+   "num": 164,
+   "kana": "はろうぃんかおり",
+   "alias": "カオリ（ハロウィン）"
   },
   {
    "name": "サラルカ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 242
+   "num": 242,
+   "kana": "さらさりあるか",
+   "alias": "ルカ（サラサリア）"
   },
   {
    "name": "ルカ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 62
+   "num": 62,
+   "kana": "るか"
   },
   {
    "name": "正月コッコロ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 102
+   "num": 102,
+   "kana": "にゅーいやーこっころ しょうがつこっころ",
+   "alias": "コッコロ（ニューイヤー）"
   },
   {
    "name": "水ユカリ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 234
+   "num": 234,
+   "kana": "さまーゆかり みずぎゆかり",
+   "alias": "ユカリ（サマー）"
   },
   {
    "name": "ノゾミ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 35
+   "num": 35,
+   "kana": "のぞみ"
   },
   {
    "name": "ムイミ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 72
+   "num": 72,
+   "kana": "むいみ"
   },
   {
    "name": "水シズル",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 156
+   "num": 156,
+   "kana": "さまーしずる みずぎしずる",
+   "alias": "シズル（サマー）"
   },
   {
    "name": "オバペコリーヌ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 178
+   "num": 178,
+   "kana": "おーばーろーどぺこりーぬ",
+   "alias": "ペコリーヌ（オーバーロード）"
   },
   {
    "name": "マコト",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 37
+   "num": 37,
+   "kana": "まこと"
   },
   {
    "name": "水ネア",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 265
+   "num": 265,
+   "kana": "さまーねあ みずぎねあ",
+   "alias": "ネア（サマー）"
   },
   {
    "name": "デレマコト",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 145
+   "num": 145,
+   "kana": "でれまこと しんでれらまこと まこと",
+   "alias": "マコト（シンデレラ）"
   },
   {
    "name": "カヤ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 96
+   "num": 96,
+   "kana": "かや"
   },
   {
    "name": "タイムカヤ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 150
+   "num": 150,
+   "kana": "たいむとらべるかや",
+   "alias": "カヤ（タイムトラベル）"
   },
   {
    "name": "正月ヒヨリ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 69
+   "num": 69,
+   "kana": "にゅーいやーひより しょうがつひより",
+   "alias": "ヒヨリ（ニューイヤー）"
   },
   {
    "name": "リベカヤ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 217
+   "num": 217,
+   "kana": "りべれいたーかや",
+   "alias": "カヤ（リベレイター）"
   },
   {
    "name": "デレリマ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 144
+   "num": 144,
+   "kana": "でれりま しんでれらりま りま",
+   "alias": "リマ（シンデレラ）"
   },
   {
    "name": "オーエドニノン",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 79
+   "num": 79,
+   "kana": "おーえどにのん",
+   "alias": "ニノン（オーエド）"
   },
   {
    "name": "アキノ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 29
+   "num": 29,
+   "kana": "あきの"
   },
   {
    "name": "水マコト",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 86
+   "num": 86,
+   "kana": "さまーまこと みずぎまこと",
+   "alias": "マコト（サマー）"
   },
   {
    "name": "水ジュン",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 123
+   "num": 123,
+   "kana": "さまーじゅん みずぎじゅん",
+   "alias": "ジュン（サマー）"
   },
   {
    "name": "ワイマツリ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 207
+   "num": 207,
+   "kana": "わいるどまつり",
+   "alias": "マツリ（ワイルド）"
   },
   {
    "name": "聖クロエ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 148
+   "num": 148,
+   "kana": "せいがくさいくろえ",
+   "alias": "クロエ（聖学祭）"
   },
   {
    "name": "マツリ",
    "element": "火",
    "attack": "b",
    "getMethod": "low",
-   "num": 57
+   "num": 57,
+   "kana": "まつり"
   },
   {
    "name": "クロエ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 91
+   "num": 91,
+   "kana": "くろえ"
   },
   {
    "name": "ハロマツリ",
    "element": "闇",
    "attack": "b",
    "getMethod": "event",
-   "num": 128
+   "num": 128,
+   "kana": "はろうぃんまつり",
+   "alias": "マツリ（ハロウィン）"
   },
   {
    "name": "バレエリコ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 71
+   "num": 71,
+   "kana": "ばれんたいんえりこ",
+   "alias": "エリコ（バレンタイン）"
   },
   {
    "name": "ウィンタークロエ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 256
+   "num": 256,
+   "kana": "うぃんたーくろえ",
+   "alias": "クロエ（ウィンター）"
   },
   {
    "name": "クリアキノ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 132
+   "num": 132,
+   "kana": "くりすますあきの",
+   "alias": "アキノ（クリスマス）"
   },
   {
    "name": "クリアヤネ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 66
+   "num": 66,
+   "kana": "くりすますあやね",
+   "alias": "アヤネ（クリスマス）"
   },
   {
    "name": "ノワールシズル",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 222
+   "num": 222,
+   "kana": "のわーるしずる",
+   "alias": "シズル（ノワール）"
   },
   {
    "name": "正月イノリ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 248
+   "num": 248,
+   "kana": "にゅーいやーいのり しょうがついのり",
+   "alias": "イノリ（ニューイヤー）"
   },
   {
    "name": "水ルカ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 119
+   "num": 119,
+   "kana": "さまーるか みずぎるか",
+   "alias": "ルカ（サマー）"
   },
   {
    "name": "正月ルカ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 174
+   "num": 174,
+   "kana": "にゅーいやーるか しょうがつるか",
+   "alias": "ルカ（ニューイヤー）"
   },
   {
    "name": "アスレイ",
    "element": "風",
    "attack": "b",
    "getMethod": "event",
-   "num": 252
+   "num": 252,
+   "kana": "あすとらるれい",
+   "alias": "レイ（アストラル）"
   },
   {
    "name": "ツムギ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 49
+   "num": 49,
+   "kana": "つむぎ"
   },
   {
    "name": "カノン",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 302
+   "num": 302,
+   "kana": "かのん"
   },
   {
    "name": "クルミ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 7
+   "num": 7,
+   "kana": "くるみ"
   },
   {
    "name": "イノリ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 116
+   "num": 116,
+   "kana": "いのり"
   },
   {
    "name": "シナツ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 311
+   "num": 311,
+   "kana": "しなつ"
   },
   {
    "name": "ナーナ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 319
+   "num": 319,
+   "kana": "なーな"
   },
   {
    "name": "プリヒヨリ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 135
+   "num": 135,
+   "kana": "ぷりんせすひより",
+   "alias": "ヒヨリ（プリンセス）"
   },
   {
    "name": "ヒヨリ",
    "element": "火",
    "attack": "b",
    "getMethod": "low",
-   "num": 4
+   "num": 4,
+   "kana": "ひより"
   },
   {
    "name": "ミソギ",
    "element": "火",
    "attack": "b",
    "getMethod": "low",
-   "num": 10
+   "num": 10,
+   "kana": "みそぎ"
   },
   {
    "name": "アヤネ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 45
+   "num": 45,
+   "kana": "あやね"
   },
   {
    "name": "ハロミソギ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 93
+   "num": 93,
+   "kana": "はろうぃんみそぎ",
+   "alias": "ミソギ（ハロウィン）"
   },
   {
    "name": "アイラ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 310
+   "num": 310,
+   "kana": "あいら"
   },
   {
    "name": "タマキ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 21
+   "num": 21,
+   "kana": "たまき"
   },
   {
    "name": "作業着タマキ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 152
+   "num": 152,
+   "kana": "さぎょうふくたまき",
+   "alias": "タマキ（作業服）"
   },
   {
    "name": "サツキ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 314
+   "num": 314,
+   "kana": "さつき"
   },
   {
    "name": "トモ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 56
+   "num": 56,
+   "kana": "とも"
   },
   {
    "name": "リベムイミ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 218
+   "num": 218,
+   "kana": "りべれいたーむいみ",
+   "alias": "ムイミ（リベレイター）"
   },
   {
    "name": "チエル",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 110
+   "num": 110,
+   "kana": "ちえる"
   },
   {
    "name": "聖チエル",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 147
+   "num": 147,
+   "kana": "せいがくさいちえる",
+   "alias": "チエル（聖学祭）"
   },
   {
    "name": "水アキノ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 232
+   "num": 232,
+   "kana": "さまーあきの みずぎあきの",
+   "alias": "アキノ（サマー）"
   },
   {
    "name": "水タマキ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 55
+   "num": 55,
+   "kana": "さまーたまき みずぎたまき",
+   "alias": "タマキ（サマー）"
   },
   {
    "name": "アスヒヨリ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 251
+   "num": 251,
+   "kana": "あすとらるひより",
+   "alias": "ヒヨリ（アストラル）"
   },
   {
    "name": "クリスティーナ（アルファ）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 290
+   "num": 290,
+   "kana": "くりすてぃーなあるふぁ"
   },
   {
    "name": "エリコ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 15
+   "num": 15,
+   "kana": "えりこ"
   },
   {
    "name": "グレイス",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 285
+   "num": 285,
+   "kana": "ぐれいす"
   },
   {
    "name": "水ペコリーヌ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 50
+   "num": 50,
+   "kana": "さまーぺこりーぬ みずぎぺこりーぬ",
+   "alias": "ペコリーヌ（サマー）"
   },
   {
    "name": "水ミソギ",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 197
+   "num": 197,
+   "kana": "さまーみそぎ みずぎみそぎ",
+   "alias": "ミソギ（サマー）"
   },
   {
    "name": "ワイクリス",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 206
+   "num": 206,
+   "kana": "わいるどくりすてぃーな くりすてぃーな",
+   "alias": "クリスティーナ（ワイルド）"
   },
   {
    "name": "ジータ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 41
+   "num": 41,
+   "kana": "じーた"
   },
   {
    "name": "ウィンターチエル",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 284
+   "num": 284,
+   "kana": "うぃんたーちえる",
+   "alias": "チエル（ウィンター）"
   },
   {
    "name": "正月ペコリーヌ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 137
+   "num": 137,
+   "kana": "にゅーいやーぺこりーぬ しょうがつぺこりーぬ",
+   "alias": "ペコリーヌ（ニューイヤー）"
   },
   {
    "name": "レイ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 5
+   "num": 5,
+   "kana": "れい"
   },
   {
    "name": "水レイ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 193
+   "num": 193,
+   "kana": "さまーれい みずぎれい",
+   "alias": "レイ（サマー）"
   },
   {
    "name": "タイムイノリ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 149
+   "num": 149,
+   "kana": "たいむとらべるいのり",
+   "alias": "イノリ（タイムトラベル）"
   },
   {
    "name": "クリイリヤ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 99
+   "num": 99,
+   "kana": "くりすますいりや",
+   "alias": "イリヤ（クリスマス）"
   },
   {
    "name": "水シノブ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 237
+   "num": 237,
+   "kana": "さまーしのぶ みずぎしのぶ",
+   "alias": "シノブ（サマー）"
   },
   {
    "name": "水アンナ",
    "element": "水",
    "attack": "m",
    "getMethod": "event",
-   "num": 118
+   "num": 118,
+   "kana": "さまーあんな みずぎあんな",
+   "alias": "アンナ（サマー）"
   },
   {
    "name": "探検アヤネ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 201
+   "num": 201,
+   "kana": "えくすぷろーらーあやね",
+   "alias": "アヤネ（エクスプローラー）"
   },
   {
    "name": "オバラビリスタ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 179
+   "num": 179,
+   "kana": "おーばーろーどらびりすた",
+   "alias": "ラビリスタ（オーバーロード）"
   },
   {
    "name": "アーモンドアイ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 354
+   "num": 354,
+   "kana": "あーもんどあい"
   },
   {
    "name": "ハロトモ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 203
+   "num": 203,
+   "kana": "はろうぃんとも",
+   "alias": "トモ（ハロウィン）"
   },
   {
    "name": "水ヒヨリ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 194
+   "num": 194,
+   "kana": "さまーひより みずぎひより",
+   "alias": "ヒヨリ（サマー）"
   },
   {
    "name": "クリクリス",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 97
+   "num": 97,
+   "kana": "くりすますくりすてぃーな くりすてぃーな",
+   "alias": "クリスティーナ（クリスマス）"
   },
   {
    "name": "ビカラ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 228
+   "num": 228,
+   "kana": "びから"
   },
   {
    "name": "コママコト",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 257
+   "num": 257,
+   "kana": "こまんだーまこと",
+   "alias": "マコト（コマンダー）"
   },
   {
    "name": "作業着ミフユ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 153
+   "num": 153,
+   "kana": "さぎょうふくみふゆ",
+   "alias": "ミフユ（作業服）"
   },
   {
    "name": "正月シェフィ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 176
+   "num": 176,
+   "kana": "にゅーいやーしぇふぃ しょうがつしぇふぃ",
+   "alias": "シェフィ（ニューイヤー）"
   },
   {
    "name": "シズル",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 33
+   "num": 33,
+   "kana": "しずる"
   },
   {
    "name": "クリス",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 61
+   "num": 61,
+   "kana": "くりすてぃーな",
+   "alias": "クリスティーナ"
   },
   {
    "name": "ヒヨリ（サラサリア）",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 312
+   "num": 312,
+   "kana": "ひよりさらさりあ"
   },
   {
    "name": "怪盗イノリ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 186
+   "num": 186,
+   "kana": "かいとういのり",
+   "alias": "イノリ（怪盗）"
   },
   {
    "name": "パイアンナ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 189
+   "num": 189,
+   "kana": "ぱいれーつあんな",
+   "alias": "アンナ（パイレーツ）"
   },
   {
    "name": "コマエリコ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 258
+   "num": 258,
+   "kana": "こまんだーえりこ",
+   "alias": "エリコ（コマンダー）"
   },
   {
    "name": "クリクルミ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 65
+   "num": 65,
+   "kana": "くりすますくるみ",
+   "alias": "クルミ（クリスマス）"
   },
   {
    "name": "正月モニカ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 286
+   "num": 286,
+   "kana": "にゅーいやーもにか しょうがつもにか",
+   "alias": "モニカ（ニューイヤー）"
   },
   {
    "name": "クリミヤコ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 171
+   "num": 171,
+   "kana": "くりすますみやこ",
+   "alias": "ミヤコ（クリスマス）"
   },
   {
    "name": "サラサレン",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 241
+   "num": 241,
+   "kana": "さらさりあされん",
+   "alias": "サレン（サラサリア）"
   },
   {
    "name": "エリカ（ガルパン）",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 336
+   "num": 336,
+   "kana": "えりかがるぱん"
   },
   {
    "name": "ネア",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 202
+   "num": 202,
+   "kana": "ねあ"
   },
   {
    "name": "水ツムギ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 158
+   "num": 158,
+   "kana": "さまーつむぎ みずぎつむぎ",
+   "alias": "ツムギ（サマー）"
   },
   {
    "name": "ミミ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 26
+   "num": 26,
+   "kana": "みみ"
   },
   {
    "name": "水ミミ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 196
+   "num": 196,
+   "kana": "さまーみみ みずぎみみ",
+   "alias": "ミミ（サマー）"
   },
   {
    "name": "シノブ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 19
+   "num": 19,
+   "kana": "しのぶ"
   },
   {
    "name": "ハロミミ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 94
+   "num": 94,
+   "kana": "はろうぃんみみ",
+   "alias": "ミミ（ハロウィン）"
   },
   {
    "name": "シェフィ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 141
+   "num": 141,
+   "kana": "しぇふぃ"
   },
   {
    "name": "ゴールドシップ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 353
+   "num": 353,
+   "kana": "ごーるどしっぷ"
   },
   {
    "name": "プリシェフィ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 272
+   "num": 272,
+   "kana": "ぷりんせすしぇふぃ",
+   "alias": "シェフィ（プリンセス）"
   },
   {
    "name": "フブキ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 279
+   "num": 279,
+   "kana": "ふぶき"
   },
   {
    "name": "クリペコリーヌ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 245
+   "num": 245,
+   "kana": "くりすますぺこりーぬ",
+   "alias": "ペコリーヌ（クリスマス）"
   },
   {
    "name": "クローチェ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 231
+   "num": 231,
+   "kana": "くろーちぇ"
   },
   {
    "name": "ハロレイ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 129
+   "num": 129,
+   "kana": "はろうぃんれい",
+   "alias": "レイ（ハロウィン）"
   },
   {
    "name": "フブキ（サマー）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 344
+   "num": 344,
+   "kana": "ふぶきさまー みずぎふぶき"
   },
   {
    "name": "プリレイ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 154
+   "num": 154,
+   "kana": "ぷりんせすれい",
+   "alias": "レイ（プリンセス）"
   },
   {
    "name": "パイシノブ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 188
+   "num": 188,
+   "kana": "ぱいれーつしのぶ",
+   "alias": "シノブ（パイレーツ）"
   },
   {
    "name": "ユイ（クリスマス）",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 320
+   "num": 320,
+   "kana": "ゆいくりすます"
   },
   {
    "name": "バレシズル",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 70
+   "num": 70,
+   "kana": "ばれんたいんしずる",
+   "alias": "シズル（バレンタイン）"
   },
   {
    "name": "シェフィ（ヴ）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 341
+   "num": 341,
+   "kana": "しぇふぃゔぁーどらっへ",
+   "alias": "シェフィ（ヴァードラッヘ）"
   },
   {
    "name": "レンマヒル",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 112
+   "num": 112,
+   "kana": "れんじゃーまひる",
+   "alias": "マヒル（レンジャー）"
   },
   {
    "name": "マヒル",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 23
+   "num": 23,
+   "kana": "まひる"
   },
   {
    "name": "ヴルム（ヴァルムドラッヘ）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 347
+   "num": 347,
+   "kana": "うるむゔぁるむどらっへ"
   },
   {
    "name": "クリマヒル",
    "element": "風",
    "attack": "b",
    "getMethod": "event",
-   "num": 172
+   "num": 172,
+   "kana": "くりすますまひる",
+   "alias": "マヒル（クリスマス）"
   },
   {
    "name": "デアリングタクト",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 356
+   "num": 356,
+   "kana": "でありんぐたくと"
   },
   {
    "name": "水リリ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 268
+   "num": 268,
+   "kana": "さまーりり みずぎりり",
+   "alias": "リリ（サマー）"
   },
   {
    "name": "クローチェ（サブマリン）",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 349
+   "num": 349,
+   "kana": "くろーちぇさぶまりん"
   },
   {
    "name": "マジトモ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 131
+   "num": 131,
+   "kana": "まじかるとも",
+   "alias": "トモ（マジカル）"
   },
   {
    "name": "ユカリ",
    "element": "光",
    "attack": "b",
    "getMethod": "low",
-   "num": 11
+   "num": 11,
+   "kana": "ゆかり"
   },
   {
    "name": "クリア",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 243
+   "num": 243,
+   "kana": "くりあ"
   },
   {
    "name": "水エリコ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 155
+   "num": 155,
+   "kana": "さまーえりこ みずぎえりこ",
+   "alias": "エリコ（サマー）"
   },
   {
    "name": "クリユカリ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 133
+   "num": 133,
+   "kana": "くりすますゆかり",
+   "alias": "ユカリ（クリスマス）"
   },
   {
    "name": "ルルィ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 337
+   "num": 337,
+   "kana": "るるぃ"
   },
   {
    "name": "モニカ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 39
+   "num": 39,
+   "kana": "もにか"
   },
   {
    "name": "クリア（サマー）",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 307
+   "num": 307,
+   "kana": "くりあさまー みずぎくりあ"
   },
   {
    "name": "ニノン",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 34
+   "num": 34,
+   "kana": "にのん"
   },
   {
    "name": "水ノゾミ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 157
+   "num": 157,
+   "kana": "さまーのぞみ みずぎのぞみ",
+   "alias": "ノゾミ（サマー）"
   },
   {
    "name": "クリノゾミ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 98
+   "num": 98,
+   "kana": "くりすますのぞみ",
+   "alias": "ノゾミ（クリスマス）"
   },
   {
    "name": "キャンプユカリ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 190
+   "num": 190,
+   "kana": "きゃんぷゆかり",
+   "alias": "ユカリ（キャンプ）"
   },
   {
    "name": "ミフユ",
    "element": "水",
    "attack": "b",
    "getMethod": "low",
-   "num": 25
+   "num": 25,
+   "kana": "みふゆ"
   },
   {
    "name": "クリクルル",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 357
+   "num": 357,
+   "kana": "くりすますくるる くるる",
+   "alias": "クルル（クリスマス）"
   },
   {
    "name": "アキサレ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 187
+   "num": 187,
+   "kana": "あきのされん",
+   "alias": "アキノ＆サレン"
   },
   {
    "name": "レンリン",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 111
+   "num": 111,
+   "kana": "れんじゃーりん",
+   "alias": "リン（レンジャー）"
   },
   {
    "name": "リベノゾミ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 216
+   "num": 216,
+   "kana": "りべれいたーのぞみ",
+   "alias": "ノゾミ（リベレイター）"
   },
   {
    "name": "正月イリヤ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 177
+   "num": 177,
+   "kana": "にゅーいやーいりや しょうがついりや",
+   "alias": "イリヤ（ニューイヤー）"
   },
   {
    "name": "イリヤ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 48
+   "num": 48,
+   "kana": "いりや"
   },
   {
    "name": "水カオリ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 87
+   "num": 87,
+   "kana": "さまーかおり みずぎかおり",
+   "alias": "カオリ（サマー）"
   },
   {
    "name": "グレイス（バニー）",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 331
+   "num": 331,
+   "kana": "ぐれいすばにー"
   },
   {
    "name": "サレン",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 32
+   "num": 32,
+   "kana": "されん"
   },
   {
    "name": "サレン（ガンナー）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 350
+   "num": 350,
+   "kana": "されんがんあー"
   },
   {
    "name": "サクラ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 315
+   "num": 315,
+   "kana": "さくら"
   },
   {
    "name": "クリヨリ",
    "element": "風",
    "attack": "m",
    "getMethod": "event",
-   "num": 210
+   "num": 210,
+   "kana": "くりすますより",
+   "alias": "ヨリ（クリスマス）"
   },
   {
    "name": "クリアカリ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 209
+   "num": 209,
+   "kana": "くりすますあかり",
+   "alias": "アカリ（クリスマス）"
   },
   {
    "name": "アンナ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 30
+   "num": 30,
+   "kana": "あんな"
   },
   {
    "name": "ハロシノブ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 58
+   "num": 58,
+   "kana": "はろうぃんしのぶ",
+   "alias": "シノブ（ハロウィン）"
   },
   {
    "name": "クルル",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 264
+   "num": 264,
+   "kana": "くるる"
   },
   {
    "name": "マジータ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 226
+   "num": 226,
+   "kana": "まじーた じーたうぉーろっく じーた",
+   "alias": "ジータ（ウォーロック）"
   },
   {
    "name": "メドゥーサ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 288
+   "num": 288,
+   "kana": "めどぅーさ"
   },
   {
    "name": "ウヅキ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 106
+   "num": 106,
+   "kana": "うづきでれます うづき",
+   "alias": "ウヅキ（デレマス）"
   },
   {
    "name": "リリ（ヴァルキュリア）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 338
+   "num": 338,
+   "kana": "りりゔぁるきゅりあ"
   },
   {
    "name": "儀ユキ",
    "element": "風",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 230
+   "num": 230,
+   "kana": "ぎそうぞくゆき",
+   "alias": "ユキ（儀装束）"
   },
   {
    "name": "カフェモニカ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 221
+   "num": 221,
+   "kana": "かふぇもにか",
+   "alias": "モニカ（カフェ）"
   },
   {
    "name": "リリ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 225
+   "num": 225,
+   "kana": "りり"
   },
   {
    "name": "リトリリ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 175
+   "num": 175,
+   "kana": "りとるりりかる みみ みそぎ きょうか",
+   "alias": "リトルリリカル"
   },
   {
    "name": "水ナナカ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 120
+   "num": 120,
+   "kana": "さまーななか みずぎななか",
+   "alias": "ナナカ（サマー）"
   },
   {
    "name": "プレシア",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 244
+   "num": 244,
+   "kana": "ぷれしあ"
   },
   {
    "name": "ツムギ（ジオゲヘナ）",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 301
+   "num": 301,
+   "kana": "つむぎじおげへな",
+   "alias": "ツムギ（ジオ・ゲヘナ）"
   },
   {
    "name": "ミホ（ガルパン）",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 334
+   "num": 334,
+   "kana": "みほがるぱん"
   },
   {
    "name": "ホウオウ",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 297
+   "num": 297,
+   "kana": "ほうおう"
   },
   {
    "name": "水ミフユ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 54
+   "num": 54,
+   "kana": "さまーみふゆ みずぎみふゆ",
+   "alias": "ミフユ（サマー）"
   },
   {
    "name": "コッコロ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 1
+   "num": 1,
+   "kana": "こっころ"
   },
   {
    "name": "プレシア（ヴァルキュリア）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 339
+   "num": 339,
+   "kana": "ぷれしあゔぁるきゅりあ"
   },
   {
    "name": "イロハ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 303
+   "num": 303,
+   "kana": "いろは"
   },
   {
    "name": "ネフィネラ（鬼面仏心）",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 327
+   "num": 327,
+   "kana": "ねふぃーねらきめんぶっしん",
+   "alias": "ネフィ＝ネラ（鬼面仏心）"
   },
   {
    "name": "ワンダーアユミ",
    "element": "風",
    "attack": "b",
    "getMethod": "event",
-   "num": 114
+   "num": 114,
+   "kana": "わんだーあゆみ",
+   "alias": "アユミ（ワンダー）"
   },
   {
    "name": "アユミ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 74
+   "num": 74,
+   "kana": "あゆみ"
   },
   {
    "name": "アメス（ガンナー）",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 351
+   "num": 351,
+   "kana": "あめすがんあー"
   },
   {
    "name": "ハロニノン",
    "element": "火",
    "attack": "b",
    "getMethod": "event",
-   "num": 165
+   "num": 165,
+   "kana": "はろうぃんにのん",
+   "alias": "ニノン（ハロウィン）"
   },
   {
    "name": "水チカ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 159
+   "num": 159,
+   "kana": "さまーちか みずぎちか",
+   "alias": "チカ（サマー）"
   },
   {
    "name": "グレア",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 77
+   "num": 77,
+   "kana": "ぐれあ"
   },
   {
    "name": "アオイ（パイロット）",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 295
+   "num": 295,
+   "kana": "あおいぱいろっと"
   },
   {
    "name": "作業着アオイ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 151
+   "num": 151,
+   "kana": "さぎょうふくあおい",
+   "alias": "アオイ（作業服）"
   },
   {
    "name": "マジモニカ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 130
+   "num": 130,
+   "kana": "まじかるもにか",
+   "alias": "モニカ（マジカル）"
   },
   {
    "name": "天アカリ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 125
+   "num": 125,
+   "kana": "えんじぇるあかり",
+   "alias": "アカリ（エンジェル）"
   },
   {
    "name": "天ヨリ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 126
+   "num": 126,
+   "kana": "えんじぇるより",
+   "alias": "ヨリ（エンジェル）"
   },
   {
    "name": "儀コッコロ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 139
+   "num": 139,
+   "kana": "ぎそうぞくこっころ",
+   "alias": "コッコロ（儀装束）"
   },
   {
    "name": "水コッコロ",
    "element": "水",
    "attack": "b",
    "getMethod": "event",
-   "num": 51
+   "num": 51,
+   "kana": "さまーこっころ みずぎこっころ",
+   "alias": "コッコロ（サマー）"
   },
   {
    "name": "ワカナ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 281
+   "num": 281,
+   "kana": "わかな"
   },
   {
    "name": "ワカナ（ウィンター）",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 329
+   "num": 329,
+   "kana": "わかなうぃんたー"
   },
   {
    "name": "レム",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 80
+   "num": 80,
+   "kana": "れむ"
   },
   {
    "name": "ネフィネラ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 266
+   "num": 266,
+   "kana": "ねふぃーねら",
+   "alias": "ネフィ＝ネラ"
   },
   {
    "name": "ラム",
    "element": "風",
    "attack": "m",
    "getMethod": "event",
-   "num": 81
+   "num": 81,
+   "kana": "らむ"
   },
   {
    "name": "プレシア（サマー）",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 306
+   "num": 306,
+   "kana": "ぷれしあさまー みずぎぷれしあ"
   },
   {
    "name": "リン",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 43
+   "num": 43,
+   "kana": "りん"
   },
   {
    "name": "アネモネ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 260
+   "num": 260,
+   "kana": "あねもね"
   },
   {
    "name": "シズリノ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 247
+   "num": 247,
+   "kana": "しずるりの",
+   "alias": "シズル＆リノ"
   },
   {
    "name": "オーエドミツキ",
    "element": "闇",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 161
+   "num": 161,
+   "kana": "おーえどみつき",
+   "alias": "ミツキ（オーエド）"
   },
   {
    "name": "アネモネ（サマー）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 308
+   "num": 308,
+   "kana": "あねもねさまー みずぎあねもね"
   },
   {
    "name": "水ユイ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 195
+   "num": 195,
+   "kana": "さまーゆい みずぎゆい",
+   "alias": "ユイ（サマー）"
   },
   {
    "name": "プリコッコロ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 113
+   "num": 113,
+   "kana": "ぷりんせすこっころ",
+   "alias": "コッコロ（プリンセス）"
   },
   {
    "name": "スプリングスズメ",
    "element": "風",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 262
+   "num": 262,
+   "kana": "すぷりんぐすずめ",
+   "alias": "スズメ（スプリング）"
   },
   {
    "name": "ラビリスタ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 124
+   "num": 124,
+   "kana": "らびりすた"
   },
   {
    "name": "正月ネネカ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 138
+   "num": 138,
+   "kana": "にゅーいやーねねか しょうがつねねか",
+   "alias": "ネネカ（ニューイヤー）"
   },
   {
    "name": "スプリングキョウカ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 261
+   "num": 261,
+   "kana": "すぷりんぐきょうか",
+   "alias": "キョウカ（スプリング）"
   },
   {
    "name": "ヴァンピィ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 192
+   "num": 192,
+   "kana": "うぁんぴぃ"
   },
   {
    "name": "ミツキ",
    "element": "闇",
    "attack": "b",
    "getMethod": "low",
-   "num": 24
+   "num": 24,
+   "kana": "みつき"
   },
   {
    "name": "ニノン（サマー）",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 309
+   "num": 309,
+   "kana": "にのんさまー みずぎにのん"
   },
   {
    "name": "水ハツネ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 121
+   "num": 121,
+   "kana": "さまーはつね みずぎはつね",
+   "alias": "ハツネ（サマー）"
   },
   {
    "name": "儀イリヤ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 229
+   "num": 229,
+   "kana": "ぎそうぞくいりや",
+   "alias": "イリヤ（儀装束）"
   },
   {
    "name": "アカリ",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 14
+   "num": 14,
+   "kana": "あかり"
   },
   {
    "name": "シオリ（ウィンター）",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 330
+   "num": 330,
+   "kana": "しおりうぃんたー"
   },
   {
    "name": "ヨリ",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 13
+   "num": 13,
+   "kana": "より"
   },
   {
    "name": "アングレア",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 212
+   "num": 212,
+   "kana": "あんぐれあ ぐれあ あんあんどぐれあ",
+   "alias": "グレア（アン＆グレア）"
   },
   {
    "name": "儀ユイ",
    "element": "風",
    "attack": "m",
    "getMethod": "event",
-   "num": 140
+   "num": 140,
+   "kana": "ぎそうぞくゆい",
+   "alias": "ユイ（儀装束）"
   },
   {
    "name": "アルカリン",
    "element": "闇",
    "attack": "m",
    "getMethod": "event",
-   "num": 227
+   "num": 227,
+   "kana": "あるけみすとかりん",
+   "alias": "カリン（アルケミスト）"
   },
   {
    "name": "ヴァンピィ（サマー）",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 345
+   "num": 345,
+   "kana": "うぁんぴぃさまー みずぎうぁんぴぃ"
   },
   {
    "name": "ハロリン",
    "element": "闇",
    "attack": "b",
    "getMethod": "event",
-   "num": 204
+   "num": 204,
+   "kana": "はろうぃんりん",
+   "alias": "リン（ハロウィン）"
   },
   {
    "name": "水サレン",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 85
+   "num": 85,
+   "kana": "さまーされん みずぎされん",
+   "alias": "サレン（サマー）"
   },
   {
    "name": "オバキャル",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 181
+   "num": 181,
+   "kana": "おーばーろーどきゃる",
+   "alias": "キャル（オーバーロード）"
   },
   {
    "name": "怪盗アユミ",
    "element": "闇",
    "attack": "b",
    "getMethod": "limited",
-   "num": 185
+   "num": 185,
+   "kana": "かいとうあゆみ",
+   "alias": "アユミ（怪盗）"
   },
   {
    "name": "ハロミヤコ",
    "element": "闇",
    "attack": "b",
    "getMethod": "event",
-   "num": 59
+   "num": 59,
+   "kana": "はろうぃんみやこ",
+   "alias": "ミヤコ（ハロウィン）"
   },
   {
    "name": "正月ミツキ",
    "element": "闇",
    "attack": "b",
    "getMethod": "event",
-   "num": 213
+   "num": 213,
+   "kana": "にゅーいやーみつき しょうがつみつき",
+   "alias": "ミツキ（ニューイヤー）"
   },
   {
    "name": "アリサ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 44
+   "num": 44,
+   "kana": "ありさ"
   },
   {
    "name": "アン",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 75
+   "num": 75,
+   "kana": "あん"
   },
   {
    "name": "ソノ",
    "element": "水",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 300
+   "num": 300,
+   "kana": "その"
   },
   {
    "name": "ルゥ",
    "element": "闇",
    "attack": "m",
    "getMethod": "event",
-   "num": 76
+   "num": 76,
+   "kana": "るぅ"
   },
   {
    "name": "デレマホ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 146
+   "num": 146,
+   "kana": "でれまほ しんでれらまほ まほ",
+   "alias": "マホ（シンデレラ）"
   },
   {
    "name": "水ネネカ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 233
+   "num": 233,
+   "kana": "さまーねねか みずぎねねか",
+   "alias": "ネネカ（サマー）"
   },
   {
    "name": "ミソラ（クリスマス）",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 321
+   "num": 321,
+   "kana": "みそらくりすます"
   },
   {
    "name": "カイザーインサイト",
    "element": "闇",
    "attack": "b",
    "getMethod": "other",
-   "num": 208
+   "num": 208,
+   "kana": "かいざーいんさいと"
   },
   {
    "name": "ネネカ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 89
+   "num": 89,
+   "kana": "ねねか"
   },
   {
    "name": "編アオイ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 90
+   "num": 90,
+   "kana": "へんにゅうせいあおい",
+   "alias": "アオイ（編入生）"
   },
   {
    "name": "水ランファ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 235
+   "num": 235,
+   "kana": "さまーらんふぁ みずぎらんふぁ",
+   "alias": "ランファ（サマー）"
   },
   {
    "name": "リノ（ニューイヤー）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 324
+   "num": 324,
+   "kana": "りのにゅーいやー しょうがつりの"
   },
   {
    "name": "カスミ（シスター）",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 318
+   "num": 318,
+   "kana": "かすみしすたー"
   },
   {
    "name": "正月キャル",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 100
+   "num": 100,
+   "kana": "にゅーいやーきゃる しょうがつきゃる",
+   "alias": "キャル（ニューイヤー）"
   },
   {
    "name": "リンド",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 277
+   "num": 277,
+   "kana": "りんど"
   },
   {
    "name": "ミオ",
    "element": "火",
    "attack": "m",
    "getMethod": "event",
-   "num": 107
+   "num": 107,
+   "kana": "みおでれます みお",
+   "alias": "ミオ（デレマス）"
   },
   {
    "name": "水ミサト",
    "element": "水",
    "attack": "m",
    "getMethod": "event",
-   "num": 122
+   "num": 122,
+   "kana": "さまーみさと みずぎみさと",
+   "alias": "ミサト（サマー）"
   },
   {
    "name": "正月ミサト",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 214
+   "num": 214,
+   "kana": "にゅーいやーみさと しょうがつみさと",
+   "alias": "ミサト（ニューイヤー）"
   },
   {
    "name": "リノ",
    "element": "火",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 40
+   "num": 40,
+   "kana": "りの"
   },
   {
    "name": "マホ（ガルパン）",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 335
+   "num": 335,
+   "kana": "まほがるぱん"
   },
   {
    "name": "ドリームマホ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 263
+   "num": 263,
+   "kana": "どりーむぱーくまほ",
+   "alias": "マホ（ドリームパーク）"
   },
   {
    "name": "スズナ",
    "element": "光",
    "attack": "b",
    "getMethod": "low",
-   "num": 20
+   "num": 20,
+   "kana": "すずな"
   },
   {
    "name": "水スズナ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 83
+   "num": 83,
+   "kana": "さまーすずな みずぎすずな",
+   "alias": "スズナ（サマー）"
   },
   {
    "name": "ヴルム",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 278
+   "num": 278,
+   "kana": "うるむ"
   },
   {
    "name": "正月ホマレ",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 215
+   "num": 215,
+   "kana": "にゅーいやーほまれ しょうがつほまれ",
+   "alias": "ホマレ（ニューイヤー）"
   },
   {
    "name": "ウィンターユニ",
    "element": "水",
    "attack": "b",
    "getMethod": "limited",
-   "num": 255
+   "num": 255,
+   "kana": "うぃんたーゆに",
+   "alias": "ユニ（ウィンター）"
   },
   {
    "name": "水ホマレ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 271
+   "num": 271,
+   "kana": "さまーほまれ みずぎほまれ",
+   "alias": "ホマレ（サマー）"
   },
   {
    "name": "シオリ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 18
+   "num": 18,
+   "kana": "しおり"
   },
   {
    "name": "レンシオリ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 224
+   "num": 224,
+   "kana": "れんじゃーしおり",
+   "alias": "シオリ（レンジャー）"
   },
   {
    "name": "マジシオリ",
    "element": "光",
    "attack": "b",
    "getMethod": "event",
-   "num": 104
+   "num": 104,
+   "kana": "まじかるしおり",
+   "alias": "シオリ（マジカル）"
   },
   {
    "name": "ノワールイオ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 169
+   "num": 169,
+   "kana": "のわーるいお",
+   "alias": "イオ（ノワール）"
   },
   {
    "name": "イオ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 31
+   "num": 31,
+   "kana": "いお"
   },
   {
    "name": "水イオ",
    "element": "水",
    "attack": "m",
    "getMethod": "event",
-   "num": 84
+   "num": 84,
+   "kana": "さまーいお みずぎいお",
+   "alias": "イオ（サマー）"
   },
   {
    "name": "ラビリスタアルファ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 289
+   "num": 289,
+   "kana": "らびりすたあるふぁ",
+   "alias": "ラビリスタ（アルファ）"
   },
   {
    "name": "正月サレン",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 287
+   "num": 287,
+   "kana": "にゅーいやーされん しょうがつされん",
+   "alias": "サレン（ニューイヤー）"
   },
   {
    "name": "クローチェ（エアリアル）",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 296
+   "num": 296,
+   "kana": "くろーちぇえありある"
   },
   {
    "name": "スズメ",
    "element": "風",
    "attack": "m",
    "getMethod": "low",
-   "num": 8
+   "num": 8,
+   "kana": "すずめ"
   },
   {
    "name": "アルノゾミ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 276
+   "num": 276,
+   "kana": "あるけみすとのぞみ",
+   "alias": "ノゾミ（アルケミスト）"
   },
   {
    "name": "正月スズメ",
    "element": "光",
    "attack": "m",
    "getMethod": "event",
-   "num": 101
+   "num": 101,
+   "kana": "にゅーいやーすずめ しょうがつすずめ",
+   "alias": "スズメ（ニューイヤー）"
   },
   {
    "name": "クリクレジッタ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 246
+   "num": 246,
+   "kana": "くりすますくれじった",
+   "alias": "クレジッタ（クリスマス）"
   },
   {
    "name": "エミリア",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 82
+   "num": 82,
+   "kana": "えみりあ"
   },
   {
    "name": "水エミリア",
    "element": "風",
    "attack": "m",
    "getMethod": "event",
-   "num": 273
+   "num": 273,
+   "kana": "さまーえみりあ みずぎえみりあ",
+   "alias": "エミリア（サマー）"
   },
   {
    "name": "ホマレ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 168
+   "num": 168,
+   "kana": "ほまれ"
   },
   {
    "name": "ライラエル（パルフェクト）",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 326
+   "num": 326,
+   "kana": "らいらえるぱるふぇくと"
   },
   {
    "name": "カスミ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 73
+   "num": 73,
+   "kana": "かすみ"
   },
   {
    "name": "マジカスミ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 103
+   "num": 103,
+   "kana": "まじかるかすみ",
+   "alias": "カスミ（マジカル）"
   },
   {
    "name": "ワンダーリノ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 115
+   "num": 115,
+   "kana": "わんだーりの",
+   "alias": "リノ（ワンダー）"
   },
   {
    "name": "ミソラ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 219
+   "num": 219,
+   "kana": "みそら"
   },
   {
    "name": "クレジッタ（サマー）",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 343
+   "num": 343,
+   "kana": "くれじったさまー みずぎくれじった"
   },
   {
    "name": "ステクルミ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 183
+   "num": 183,
+   "kana": "すてーじくるみ",
+   "alias": "クルミ（ステージ）"
   },
   {
    "name": "キャンプアオイ",
    "element": "風",
    "attack": "b",
    "getMethod": "event",
-   "num": 191
+   "num": 191,
+   "kana": "きゃんぷあおい",
+   "alias": "アオイ（キャンプ）"
   },
   {
    "name": "アラクネ",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 316
+   "num": 316,
+   "kana": "あらくね"
   },
   {
    "name": "ハツシオ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 160
+   "num": 160,
+   "kana": "はつねしおり",
+   "alias": "ハツネ＆シオリ"
   },
   {
    "name": "コッコロ（大人）",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 322
+   "num": 322,
+   "kana": "こっころきょうどうようくん",
+   "alias": "コッコロ（嚮導幼君）"
   },
   {
    "name": "ミサト",
    "element": "風",
    "attack": "m",
    "getMethod": "low",
-   "num": 47
+   "num": 47,
+   "kana": "みさと"
   },
   {
    "name": "ラッキーライラック",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 355
+   "num": 355,
+   "kana": "らっきーらいらっく"
   },
   {
    "name": "水カスミ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 142
+   "num": 142,
+   "kana": "さまーかすみ みずぎかすみ",
+   "alias": "カスミ（サマー）"
   },
   {
    "name": "正月カスミ",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 250
+   "num": 250,
+   "kana": "にゅーいやーかすみ しょうがつかすみ",
+   "alias": "カスミ（ニューイヤー）"
   },
   {
    "name": "ナナカ",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 63
+   "num": 63,
+   "kana": "ななか"
   },
   {
    "name": "ライラエル",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 238
+   "num": 238,
+   "kana": "らいらえる"
   },
   {
    "name": "ハロナナカ",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 205
+   "num": 205,
+   "kana": "はろうぃんななか",
+   "alias": "ナナカ（ハロウィン）"
   },
   {
    "name": "ステミサキ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 184
+   "num": 184,
+   "kana": "すてーじみさき",
+   "alias": "ミサキ（ステージ）"
   },
   {
    "name": "水アメス",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 269
+   "num": 269,
+   "kana": "さまーあめす みずぎあめす",
+   "alias": "アメス（サマー）"
   },
   {
    "name": "正月ユイ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 67
+   "num": 67,
+   "kana": "にゅーいやーゆい しょうがつゆい",
+   "alias": "ユイ（ニューイヤー）"
   },
   {
    "name": "アメス",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 199
+   "num": 199,
+   "kana": "あめす"
   },
   {
    "name": "フィオ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 292
+   "num": 292,
+   "kana": "ふぃお"
   },
   {
    "name": "プリキャル",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 143
+   "num": 143,
+   "kana": "ぷりんせすきゃる",
+   "alias": "キャル（プリンセス）"
   },
   {
    "name": "クリイオ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 283
+   "num": 283,
+   "kana": "くりすますいお",
+   "alias": "イオ（クリスマス）"
   },
   {
    "name": "キャル",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 0
+   "num": 0,
+   "kana": "きゃる"
   },
   {
    "name": "編スズナ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 240
+   "num": 240,
+   "kana": "へんにゅうせいすずな",
+   "alias": "スズナ（編入生）"
   },
   {
    "name": "クリライラエル",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 282
+   "num": 282,
+   "kana": "くりすますらいらえる",
+   "alias": "ライラエル（クリスマス）"
   },
   {
    "name": "クレジッタ",
    "element": "光",
    "attack": "b",
    "getMethod": "limited",
-   "num": 163
+   "num": 163,
+   "kana": "くれじった"
   },
   {
    "name": "レンコッコロ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 223
+   "num": 223,
+   "kana": "れんじゃーこっころ",
+   "alias": "コッコロ（レンジャー）"
   },
   {
    "name": "水ミソラ",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 267
+   "num": 267,
+   "kana": "さまーみそら みずぎみそら",
+   "alias": "ミソラ（サマー）"
   },
   {
    "name": "ルイズマリー",
    "element": "火",
    "attack": "b",
    "getMethod": "limited",
-   "num": 299
+   "num": 299,
+   "kana": "るいずまりー"
   },
   {
    "name": "ハツネ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 36
+   "num": 36,
+   "kana": "はつね"
   },
   {
    "name": "ルイズマリー（サマー）",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 342
+   "num": 342,
+   "kana": "るいずまりーさまー みずぎるいずまりー"
   },
   {
    "name": "ネネカ（アルファ）",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 291
+   "num": 291,
+   "kana": "ねねかあるふぁ"
   },
   {
    "name": "ミサキ",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 9
+   "num": 9,
+   "kana": "みさき"
   },
   {
    "name": "ハロスズナ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 166
+   "num": 166,
+   "kana": "はろうぃんすずな",
+   "alias": "スズナ（ハロウィン）"
   },
   {
    "name": "クリリノ",
    "element": "光",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 173
+   "num": 173,
+   "kana": "くりすますりの",
+   "alias": "リノ（クリスマス）"
   },
   {
    "name": "ルナ",
    "element": "闇",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 95
+   "num": 95,
+   "kana": "るな"
   },
   {
    "name": "プリユイ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 117
+   "num": 117,
+   "kana": "ぷりんせすゆい",
+   "alias": "ユイ（プリンセス）"
   },
   {
    "name": "クリチカ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 64
+   "num": 64,
+   "kana": "くりすますちか",
+   "alias": "チカ（クリスマス）"
   },
   {
    "name": "キャル（覇瞳天星）",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 333
+   "num": 333,
+   "kana": "きゃるはどうてんせい"
   },
   {
    "name": "アスユイ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 253
+   "num": 253,
+   "kana": "あすとらるゆい",
+   "alias": "ユイ（アストラル）"
   },
   {
    "name": "チカ（儀装束）",
    "element": "風",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 294
+   "num": 294,
+   "kana": "ちかぎそうぞく"
   },
   {
    "name": "水スズメ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 52
+   "num": 52,
+   "kana": "さまーすずめ みずぎすずめ",
+   "alias": "スズメ（サマー）"
   },
   {
    "name": "水エキドナ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 275
+   "num": 275,
+   "kana": "さまーえきどな みずぎえきどな",
+   "alias": "エキドナ（サマー）"
   },
   {
    "name": "ランファ（儀装束）",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 293
+   "num": 293,
+   "kana": "らんふぁぎそうぞく"
   },
   {
    "name": "水キャル",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 53
+   "num": 53,
+   "kana": "さまーきゃる みずぎきゃる",
+   "alias": "キャル（サマー）"
   },
   {
    "name": "リーザ",
    "element": "風",
    "attack": "b",
    "getMethod": "limited",
-   "num": 348
+   "num": 348,
+   "kana": "りーざ"
   },
   {
    "name": "アグライア",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 352
+   "num": 352,
+   "kana": "あぐらいあ"
   },
   {
    "name": "ランファ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 182
+   "num": 182,
+   "kana": "らんふぁ"
   },
   {
    "name": "アオイ",
    "element": "風",
    "attack": "b",
    "getMethod": "low",
-   "num": 6
+   "num": 6,
+   "kana": "あおい"
   },
   {
    "name": "エリス（サマー）",
    "element": "風",
    "attack": "m",
    "getMethod": "limited",
-   "num": 304
+   "num": 304,
+   "kana": "えりすさまー みずぎえりす"
   },
   {
    "name": "カリン",
    "element": "風",
    "attack": "m",
    "getMethod": "other",
-   "num": 167
+   "num": 167,
+   "kana": "かりん"
   },
   {
    "name": "チカ",
    "element": "風",
    "attack": "m",
    "getMethod": "low",
-   "num": 22
+   "num": 22,
+   "kana": "ちか"
   },
   {
    "name": "水マホ",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 88
+   "num": 88,
+   "kana": "さまーまほ みずぎまほ",
+   "alias": "マホ（サマー）"
   },
   {
    "name": "探検マホ",
    "element": "風",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 200
+   "num": 200,
+   "kana": "えくすぷろーらーまほ",
+   "alias": "マホ（エクスプローラー）"
   },
   {
    "name": "マホ",
    "element": "火",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 38
+   "num": 38,
+   "kana": "まほ"
   },
   {
    "name": "オーエドユキ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 162
+   "num": 162,
+   "kana": "おーえどゆき",
+   "alias": "ユキ（オーエド）"
   },
   {
    "name": "ユイ",
    "element": "光",
    "attack": "m",
    "getMethod": "low",
-   "num": 3
+   "num": 3,
+   "kana": "ゆい"
   },
   {
    "name": "エリス",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 254
+   "num": 254,
+   "kana": "えりす"
   },
   {
    "name": "正月ハツネ",
    "element": "光",
    "attack": "m",
    "getMethod": "limited",
-   "num": 249
+   "num": 249,
+   "kana": "にゅーいやーはつね しょうがつはつね",
+   "alias": "ハツネ（ニューイヤー）"
   },
   {
    "name": "編キャル",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 239
+   "num": 239,
+   "kana": "へんにゅうせいきゃる",
+   "alias": "キャル（編入生）"
   },
   {
    "name": "ユキ",
    "element": "闇",
    "attack": "m",
    "getMethod": "low",
-   "num": 28
+   "num": 28,
+   "kana": "ゆき"
   },
   {
    "name": "ユニ",
    "element": "光",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 109
+   "num": 109,
+   "kana": "ゆに"
   },
   {
    "name": "聖ユニ",
    "element": "風",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 180
+   "num": 180,
+   "kana": "せいがくさいゆに",
+   "alias": "ユニ（聖学祭）"
   },
   {
    "name": "キョウカ",
    "element": "水",
    "attack": "m",
    "getMethod": "permanent",
-   "num": 46
+   "num": 46,
+   "kana": "きょうか"
   },
   {
    "name": "水キョウカ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 198
+   "num": 198,
+   "kana": "さまーきょうか みずぎきょうか",
+   "alias": "キョウカ（サマー）"
   },
   {
    "name": "ハロミサキ",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 60
+   "num": 60,
+   "kana": "はろうぃんみさき",
+   "alias": "ミサキ（ハロウィン）"
   },
   {
    "name": "キョウカ（ゴシック）",
    "element": "闇",
    "attack": "m",
    "getMethod": "limited",
-   "num": 332
+   "num": 332,
+   "kana": "きょうかごしっく"
   },
   {
    "name": "ハロキョウカ",
    "element": "火",
    "attack": "m",
    "getMethod": "limited",
-   "num": 92
+   "num": 92,
+   "kana": "はろうぃんきょうか",
+   "alias": "キョウカ（ハロウィン）"
   },
   {
    "name": "カフェタマキ",
    "element": "風",
    "attack": "b",
    "getMethod": "permanent",
-   "num": 220
+   "num": 220,
+   "kana": "かふぇたまき",
+   "alias": "タマキ（カフェ）"
   },
   {
    "name": "ネビア",
    "element": "光",
    "attack": "m",
    "getMethod": "other",
-   "num": 270
+   "num": 270,
+   "kana": "ねびあ"
   },
   {
    "name": "ユキノ",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 313
+   "num": 313,
+   "kana": "ゆきの"
   },
   {
    "name": "ティア",
    "element": "水",
    "attack": "m",
    "getMethod": "limited",
-   "num": 346
+   "num": 346,
+   "kana": "てぃあ"
   }
  ]
 }
